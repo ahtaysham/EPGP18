@@ -22,7 +22,9 @@
 .course-choice{display:flex;gap:8px;align-items:flex-start;background:#f7f8fb;border:1px solid var(--line);border-radius:9px;padding:8px;font-size:10px}
 .course-choice input{margin-top:2px}
 @media(max-width:600px){#cloudCourseChoices{grid-template-columns:1fr!important}}
-</style></head><body>
+/* Hide login-dependent cohort community */
+#community { display: none !important; }
+[data-view="community"] { display: none !important; }</style></head><body>
 <div class="shell">
 <aside class="sidebar"><div class="brand"><img class="brand-logo" src="assets/iimk-logo-transparent.png" alt="IIM Kozhikode logo"><div><b>EPGP18 BATCH</b><small>IIM Kozhikode · Quarter V</small></div></div>
 <div class="navlabel">WORKSPACE</div><nav class="nav">
