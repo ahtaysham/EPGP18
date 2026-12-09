@@ -24,7 +24,12 @@
 @media(max-width:600px){#cloudCourseChoices{grid-template-columns:1fr!important}}
 /* Hide login-dependent cohort community */
 #community { display: none !important; }
-[data-view="community"] { display: none !important; }</style></head><body>
+[data-view="community"] { display: none !important; }/* Disable login-dependent Cohort Community */
+#community,
+[data-view="community"],
+[onclick*="showView('community')"] {
+  display: none !important;
+}</style></head><body>
 <div class="shell">
 <aside class="sidebar"><div class="brand"><img class="brand-logo" src="assets/iimk-logo-transparent.png" alt="IIM Kozhikode logo"><div><b>EPGP18 BATCH</b><small>IIM Kozhikode · Quarter V</small></div></div>
 <div class="navlabel">WORKSPACE</div><nav class="nav">
